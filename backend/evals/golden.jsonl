@@ -1,0 +1,8 @@
+{"question": "Which project builds a RAG pipeline over call analytics?", "expected_repo": "call-analytics-rag-pipeline"}
+{"question": "Where is the lakehouse for card payments?", "expected_repo": "card-payments-lakehouse"}
+{"question": "Which repo publishes a wildfire risk feed?", "expected_repo": "wildfire-risk-feed"}
+{"question": "Which project streams change data capture events into a lakehouse?", "expected_repo": "cdc-streaming-lakehouse"}
+{"question": "Which repo monitors data quality?", "expected_repo": "data-quality-monitor"}
+{"question": "Where is the California reservoir pipeline that runs on Azure?", "expected_repo": "ca-reservoir-azure-pipeline"}
+{"question": "Which project reports K-12 attendance?", "expected_repo": "K12AttendanceReportingPipeline"}
+{"question": "Which repo is the self-service data platform?", "expected_repo": "self-service-data-platform"}
